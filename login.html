@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src https://fonts.gstatic.com https://cdnjs.cloudflare.com; script-src 'self'; connect-src 'self';">
+<title>Patient Portal Sign In — Pulse Care Hospital</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="main.css">
+</head>
+<body class="auth-page">
+
+<div class="auth-shell">
+  <div class="auth-side">
+    <div>
+      <div class="logo"><i class="fa-solid fa-heart-pulse"></i>Pulse Care</div>
+      <h2>Your care, secured.</h2>
+      <p>Sign in to manage appointments, view medical records, and message your care team — all in one protected portal.</p>
+      <ul class="security-points">
+        <li><i class="fa-solid fa-key"></i> Passwords are salted and hashed, never stored as plain text.</li>
+        <li><i class="fa-solid fa-user-shield"></i> Access is role-based: patients, doctors and admins each see only what they should.</li>
+        <li><i class="fa-solid fa-hourglass-half"></i> Sessions expire automatically after a period of inactivity.</li>
+        <li><i class="fa-solid fa-triangle-exclamation"></i> Repeated failed sign-ins are temporarily locked out.</li>
+        <li><i class="fa-solid fa-clipboard-list"></i> Security-relevant activity is recorded to an audit log.</li>
+      </ul>
+    </div>
+    <div class="demo-accounts">
+      <strong>Demo accounts</strong> (this project has no real server — data lives only in your browser)<br>
+      Patient: <code>patient</code> / <code>Patient#2026!</code><br>
+      Doctor: <code>dr.kea</code> / <code>Cardio#2026!</code><br>
+      Admin: <code>admin</code> / <code>Admin#2026!</code>
+    </div>
+  </div>
+
+  <div class="auth-main">
+    <div class="auth-tabs">
+      <button id="showLogin" class="tab-active" type="button">Sign in</button>
+      <button id="showRegister" type="button">Create account</button>
+    </div>
+
+    <div class="auth-panel active" id="loginPanel">
+      <form id="loginForm" class="stack-form" novalidate>
+        <div class="field">
+          <label for="loginUsername">Username</label>
+          <input type="text" id="loginUsername" autocomplete="username" placeholder="patient">
+          <span class="error-msg"></span>
+        </div>
+        <div class="field">
+          <label for="loginPassword">Password</label>
+          <input type="password" id="loginPassword" autocomplete="current-password" placeholder="••••••••">
+          <span class="error-msg"></span>
+        </div>
+        <div class="alert alert-error" id="loginAlert"></div>
+        <div class="lockout-msg" id="loginLockout"></div>
+        <button class="btn btn-primary" type="submit" style="justify-content:center;">Sign in</button>
+      </form>
+    </div>
+
+    <div class="auth-panel" id="registerPanel">
+      <form id="registerForm" class="stack-form" novalidate>
+        <div class="field">
+          <label for="regFullName">Full name</label>
+          <input type="text" id="regFullName" autocomplete="name">
+          <span class="error-msg"></span>
+        </div>
+        <div class="field">
+          <label for="regUsername">Username</label>
+          <input type="text" id="regUsername" autocomplete="username">
+          <span class="error-msg"></span>
+        </div>
+        <div class="field">
+          <label for="regEmail">Email</label>
+          <input type="email" id="regEmail" autocomplete="email">
+          <span class="error-msg"></span>
+        </div>
+        <div class="field">
+          <label for="regPhone">Phone</label>
+          <input type="tel" id="regPhone" autocomplete="tel">
+          <span class="error-msg"></span>
+        </div>
+        <div class="field">
+          <label for="regPassword">Password</label>
+          <input type="password" id="regPassword" autocomplete="new-password">
+          <div class="strength-meter"><div class="strength-fill" id="strengthFill" data-level="0"></div></div>
+          <span class="strength-label" id="strengthLabel"></span>
+          <span class="error-msg"></span>
+        </div>
+        <div class="field">
+          <label for="regConfirm">Confirm password</label>
+          <input type="password" id="regConfirm" autocomplete="new-password">
+          <span class="error-msg"></span>
+        </div>
+        <div class="alert alert-success" id="registerAlert"></div>
+        <button class="btn btn-primary" type="submit" style="justify-content:center;">Create account</button>
+        <p class="form-hint">New accounts are created with the patient role. Doctor and admin accounts are provisioned by hospital staff.</p>
+      </form>
+    </div>
+
+    <p class="auth-footer-link"><a href="index.html"><i class="fa-solid fa-arrow-left"></i> Back to the main site</a></p>
+  </div>
+</div>
+
+<script src="security.js"></script>
+<script src="database.js"></script>
+<script src="auth.js"></script>
+</body>
+</html>

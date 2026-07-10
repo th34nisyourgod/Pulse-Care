@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src https://fonts.gstatic.com https://cdnjs.cloudflare.com; script-src 'self'; connect-src 'self';">
+<title>Pulse Care Hospital</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+<header id="site-header">
+  <nav>
+    <div class="logo"><i class="fa-solid fa-heart-pulse"></i>Pulse Care</div>
+    <div class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#doctors">Doctors</a>
+      <a href="#testimonials">Patients say</a>
+      <a href="#appointment">Book visit</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div class="nav-actions">
+      <a class="btn btn-outline" href="login.html"><i class="fa-solid fa-lock"></i>Patient portal</a>
+      <button class="btn btn-primary" onclick="document.getElementById('appointment').scrollIntoView()">Book visit</button>
+      <button class="burger" id="burgerBtn" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#services">Services</a>
+    <a href="#doctors">Doctors</a>
+    <a href="#testimonials">Patients say</a>
+    <a href="#appointment">Book visit</a>
+    <a href="#faq">FAQ</a>
+    <a href="login.html"><i class="fa-solid fa-lock"></i> Patient portal</a>
+  </div>
+</header>
+
+<section class="hero">
+  <svg class="ecg-wrap" viewBox="0 0 700 70" preserveAspectRatio="none">
+    <path class="ecg-path" d="M0,35 L120,35 L140,12 L160,58 L180,35 L260,35 L280,5 L300,65 L320,35 L700,35" fill="none" stroke="#0b6e5d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  </svg>
+  <div class="container hero-grid">
+    <div class="reveal">
+      <p class="eyebrow">Pulse Care Hospital</p>
+      <h1>Care that keeps watch, day and night</h1>
+      <p class="lead">Book appointments, track prescriptions, and reach your doctor in one calm, uncluttered place. Emergency care available around the clock.</p>
+      <div class="hero-cta">
+        <button class="btn btn-primary" onclick="document.getElementById('appointment').scrollIntoView()"><i class="fa-solid fa-calendar-check"></i>Book an appointment</button>
+        <button class="btn btn-outline" onclick="document.getElementById('doctors').scrollIntoView()">Find a doctor</button>
+      </div>
+    </div>
+    <div class="reveal hero-visual">
+      <div class="pulse-dot" style="top:40%;left:45%;"></div>
+      <i class="fa-solid fa-hospital" style="font-size:64px;color:var(--brand);"></i>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="container">
+    <p class="eyebrow reveal">What we offer</p>
+    <h2 class="reveal">Services built around you</h2>
+    <p class="lead reveal">From emergencies to routine checkups, every department works from the same calm, coordinated system.</p>
+    <div class="grid-4" style="margin-top:36px;">
+      <div class="card reveal"><i class="fa-solid fa-truck-medical"></i><h3>Emergency care</h3><p>Open 24 hours, every day of the year.</p></div>
+      <div class="card reveal"><i class="fa-solid fa-calendar-days"></i><h3>Appointments</h3><p>Same-day slots with your preferred doctor.</p></div>
+      <div class="card reveal"><i class="fa-solid fa-pills"></i><h3>Pharmacy</h3><p>On-site dispensing with stock you can trust.</p></div>
+      <div class="card reveal"><i class="fa-solid fa-microscope"></i><h3>Lab tests</h3><p>Results delivered within 24 hours.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="stats-section">
+  <div class="container grid-4-center">
+    <div class="reveal"><p class="stat-num" data-target="42">0</p><p class="stat-label">Doctors</p></div>
+    <div class="reveal"><p class="stat-num" data-target="18000">0</p><p class="stat-label">Patients served</p></div>
+    <div class="reveal"><p class="stat-num" data-target="120">0</p><p class="stat-label">Beds</p></div>
+    <div class="reveal"><p class="stat-num" data-target="24">0</p><p class="stat-label">Hours open</p></div>
+  </div>
+</section>
+
+<section id="doctors">
+  <div class="container">
+    <p class="eyebrow reveal">Our team</p>
+    <h2 class="reveal">Meet a few of our doctors</h2>
+    <div class="grid-3" style="margin-top:36px;">
+      <div class="doctor-card reveal">
+        <div class="doctor-photo"><i class="fa-solid fa-user-doctor"></i></div>
+        <div class="doctor-info"><h3>Dr. Kea Sovann</h3><p>Cardiology</p></div>
+      </div>
+      <div class="doctor-card reveal">
+        <div class="doctor-photo"><i class="fa-solid fa-user-doctor"></i></div>
+        <div class="doctor-info"><h3>Dr. Ang Lina</h3><p>Pediatrics</p></div>
+      </div>
+      <div class="doctor-card reveal">
+        <div class="doctor-photo"><i class="fa-solid fa-user-doctor"></i></div>
+        <div class="doctor-info"><h3>Dr. Prum Dara</h3><p>General surgery</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="testimonials" class="testimonial-section">
+  <div class="container">
+    <p class="eyebrow reveal" style="text-align:center;">Patients say</p>
+    <h2 class="reveal" style="text-align:center;">Trusted by families nearby</h2>
+    <div class="carousel reveal" style="margin-top:32px;">
+      <div class="slide active"><p>"The staff walked me through every step. I never felt rushed or unheard."</p><p class="author">— Sok Dara</p></div>
+      <div class="slide"><p>"Booking a same-day appointment took less than a minute online."</p><p class="author">— Chan Sopheak</p></div>
+      <div class="slide"><p>"Clear billing, clear answers. Exactly what a hospital visit should feel like."</p><p class="author">— Heng Vibol</p></div>
+      <div class="dots">
+        <span class="dot active" data-index="0"></span>
+        <span class="dot" data-index="1"></span>
+        <span class="dot" data-index="2"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="appointment" class="appointment-section">
+  <div class="container">
+    <p class="eyebrow reveal" style="text-align:center;">Book a visit</p>
+    <h2 class="reveal" style="text-align:center;">Schedule your appointment</h2>
+    <p class="lead reveal" style="text-align:center;margin:0 auto;">Prefer to manage bookings, records and prescriptions in one place? <a href="login.html" style="color:var(--brand);font-weight:600;">Sign in to the patient portal</a> instead.</p>
+    <form class="form-grid reveal" id="apptForm" style="margin-top:32px;" novalidate>
+      <div class="field">
+        <label for="fullName">Full name</label>
+        <input type="text" id="fullName" placeholder="Sok Dara" />
+        <span class="error-msg"></span>
+      </div>
+      <div class="field">
+        <label for="phone">Phone number</label>
+        <input type="tel" id="phone" placeholder="012 345 678" />
+        <span class="error-msg"></span>
+      </div>
+      <div class="field">
+        <label for="department">Department</label>
+        <select id="department">
+          <option value="">Choose a department</option>
+          <option>Cardiology</option>
+          <option>Pediatrics</option>
+          <option>General surgery</option>
+          <option>Emergency</option>
+        </select>
+        <span class="error-msg"></span>
+      </div>
+      <div class="field">
+        <label for="apptDate">Preferred date</label>
+        <input type="date" id="apptDate" />
+        <span class="error-msg"></span>
+      </div>
+      <div class="field full">
+        <label for="notes">Notes (optional)</label>
+        <textarea id="notes" rows="3" placeholder="Anything your doctor should know beforehand"></textarea>
+      </div>
+      <div class="field full">
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Confirm appointment</button>
+      </div>
+    </form>
+    <div class="form-success" id="formSuccess" style="max-width:640px;margin:0 auto;">Appointment requested. We will call you to confirm the time.</div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="container" style="max-width:720px;">
+    <p class="eyebrow reveal">Questions</p>
+    <h2 class="reveal">Frequently asked questions</h2>
+    <div style="margin-top:24px;">
+      <div class="faq-item reveal">
+        <div class="faq-q">Do you accept walk-ins for emergencies?<i class="fa-solid fa-plus"></i></div>
+        <div class="faq-a"><p>Yes, the emergency department accepts walk-ins 24 hours a day, no appointment needed.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-q">Can I reschedule an appointment online?<i class="fa-solid fa-plus"></i></div>
+        <div class="faq-a"><p>Yes, sign in to the patient portal and manage the appointment directly, or call the front desk.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-q">Does the pharmacy fill outside prescriptions?<i class="fa-solid fa-plus"></i></div>
+        <div class="faq-a"><p>Our on-site pharmacy fills prescriptions from any licensed doctor, not only our own staff.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-q">Is my medical information kept private?<i class="fa-solid fa-plus"></i></div>
+        <div class="faq-a"><p>Only you and the clinicians treating you can view your records, and every access to the portal is logged.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="cta-banner reveal">
+    <h2>Your health, always within reach</h2>
+    <p style="color:#e1f5ee;margin:12px auto 24px;max-width:420px;">Book your first visit today and meet the team looking after you.</p>
+    <button class="btn" style="background:#fff;color:var(--brand-dark);" onclick="document.getElementById('appointment').scrollIntoView()">Book an appointment</button>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo" style="color:#fff;"><i class="fa-solid fa-heart-pulse"></i>Pulse Care</div>
+        <p style="font-size:13px;color:#a9b5b1;margin-top:10px;max-width:260px;">Calm, coordinated care for every stage of life.</p>
+      </div>
+      <div><h4>Departments</h4><ul><li>Emergency</li><li>Cardiology</li><li>Pediatrics</li><li>Surgery</li></ul></div>
+      <div><h4>Hospital</h4><ul><li>About us</li><li>Doctors</li><li>Careers</li><li><a href="login.html">Patient portal</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><i class="fa-solid fa-phone"></i> 023 555 0172</li><li><i class="fa-solid fa-envelope"></i> care@pulsecare.example</li><li><i class="fa-solid fa-location-dot"></i> Phnom Penh, Cambodia</li></ul></div>
+    </div>
+    <div class="footer-bottom">© 2026 Pulse Care Hospital. All rights reserved.</div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTopBtn" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src https://fonts.gstatic.com https://cdnjs.cloudflare.com; script-src 'self'; connect-src 'self';">
+<title>Dashboard — Pulse Care Hospital</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="main.css">
+</head>
+<body class="dash-body">
+
+<header class="dash-header">
+  <div class="container">
+    <div class="logo"><i class="fa-solid fa-heart-pulse"></i>Pulse Care</div>
+    <div class="dash-user">
+      <div>
+        <div style="font-size:14px;font-weight:600;text-align:right;" id="userName">—</div>
+        <span class="role-badge" id="userRole">—</span>
+      </div>
+      <div class="avatar-circle"><i class="fa-solid fa-user"></i></div>
+      <input type="hidden" id="sessionCsrf">
+      <button class="btn btn-outline" id="logoutBtn"><i class="fa-solid fa-arrow-right-from-bracket"></i>Sign out</button>
+    </div>
+  </div>
+</header>
+
+<main class="dash-main">
+  <div class="container">
+    <div class="dash-intro">
+      <h1>Welcome back</h1>
+      <p>Everything here is scoped to your account. Actions are logged for security.</p>
+    </div>
+    <div id="view"><p class="empty">Loading your dashboard…</p></div>
+  </div>
+</main>
+
+<div class="session-warning" id="sessionWarning">
+  <span><i class="fa-solid fa-clock"></i> Your session ends in <strong id="sessionCountdown">60</strong>s.</span>
+  <button id="stayActiveBtn" type="button">Stay signed in</button>
+</div>
+
+<script src="assets/js/security.js"></script>
+<script src="assets/js/database.js"></script>
+<script src="assets/js/dashboard.js"></script>
+</body>
+</html>
